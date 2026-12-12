@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LapisGo: learn the board game Go</title>
+<meta name="description" content="Learn the board game Go with short lessons, then play a quiet game on a small board. Coming soon for iPhone, iPad and Mac.">
+<link rel="icon" href="images/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script src="try.js" defer></script>
+</head>
+<body class="landing">
+<header>
+<a class="home" href="index.html"><img src="images/icon.svg" alt="">LapisGo</a>
+<nav aria-label="Main"><a class="wide" href="#learn">Learn</a><a class="wide" href="#play">Play</a><a class="wide" href="#questions">Questions</a><a href="support.html">Help</a><a href="privacy.html">Privacy</a></nav>
+</header>
+<main>
+
+<!-- To add a section, copy one <section class="part"> and change its text. class="part wood" gives it a wooden background. -->
+
+<section class="hero">
+<!-- The first 20 moves of a real game, played by the app's own engine, seen from White's side. -->
+<div class="stage" aria-hidden="true"><div class="goban"><i class="b" style="--x:4;--y:4;--i:0"></i><i class="w" style="--x:6;--y:4;--i:1"></i><i class="b" style="--x:4;--y:6;--i:2"></i><i class="w" style="--x:3;--y:4;--i:3"></i><i class="b" style="--x:4;--y:5;--i:4"></i><i class="w" style="--x:4;--y:3;--i:5"></i><i class="b" style="--x:5;--y:3;--i:6"></i><i class="w" style="--x:4;--y:2;--i:7"></i><i class="b" style="--x:5;--y:2;--i:8"></i><i class="w" style="--x:4;--y:1;--i:9"></i><i class="b" style="--x:5;--y:4;--i:10"></i><i class="w" style="--x:5;--y:1;--i:11"></i><i class="b" style="--x:6;--y:1;--i:12"></i><i class="w" style="--x:6;--y:2;--i:13"></i><i class="b" style="--x:6;--y:3;--i:14"></i><i class="w" style="--x:7;--y:2;--i:15"></i><i class="b" style="--x:7;--y:3;--i:16"></i><i class="w" style="--x:3;--y:3;--i:17"></i><i class="b" style="--x:2;--y:5;--i:18"></i><i class="w" style="--x:3;--y:5;--i:19"></i></div></div>
+<div class="say">
+<h1>Learn Go, <br>one move at a time</h1>
+<p>Go has simple rules and a lifetime of depth. LapisGo helps you place your first stone.</p>
+<p class="soon">Coming soon <span>Free for iPhone, iPad and Mac</span></p>
+</div>
+</section>
+
+<section class="part" id="try" hidden>
+<h2>Your first capture</h2>
+<p>The empty points next to a stone, along the lines, are its liberties. White has one left. Fill it.</p>
+<div class="try" role="group" aria-label="Board. Use the arrow keys to move between empty points."></div>
+<p class="answer" role="status">You are Black. Tap a crossing.</p>
+<button class="again" type="button" hidden>Play it again</button>
+</section>
+
+<section class="part" id="learn">
+<h2>Learn by playing</h2>
+<p>16 short lessons teach the basics, one idea at a time. Then try five puzzles.</p>
+<div class="trio">
+<picture>
+<source srcset="images/eyes-dark.webp" media="(prefers-color-scheme: dark)">
+<img src="images/eyes-light.webp" width="780" height="1688" alt="Lesson 6, Make two eyes: a black group in the corner with one space to split in two." loading="lazy">
+</picture>
+<picture>
+<source srcset="images/capture-dark.webp" media="(prefers-color-scheme: dark)">
+<img src="images/capture-light.webp" width="780" height="1688" alt="Lesson 2, Capture a stone: three black stones surround a white one, with one point left to fill." loading="lazy">
+</picture>
+<picture>
+<source srcset="images/ladder-dark.webp" media="(prefers-color-scheme: dark)">
+<img src="images/ladder-light.webp" width="780" height="1688" alt="Lesson 15, The ladder: chase the white stone until it is captured." loading="lazy">
+</picture>
+</div>
+</section>
+
+<section class="part wood" id="play">
+<h2>Play the computer</h2>
+<p>Choose Easy, Medium or Hard. The computer runs on your device, so you can play without a connection.</p>
+<img class="board" src="images/hint.webp" width="1050" height="1050" alt="A game in LapisGo on a 9x9 board. A circle marks the move that Hint suggests." loading="lazy">
+<p>Stuck? Tap Hint and the app marks a move to try. Changed your mind? Undo takes you back to your previous turn.</p>
+</section>
+
+<section class="part side">
+<div>
+<h2>See how it ended</h2>
+<p>When both players pass, the app counts the score and marks who owns each point.</p>
+</div>
+<picture>
+<source srcset="images/end-dark.webp" media="(prefers-color-scheme: dark)">
+<img src="images/end-light.webp" width="900" height="1200" alt="A finished game: small squares mark the points each player owns. The computer wins by half a point." loading="lazy">
+</picture>
+</section>
+
+<section class="part facts">
+<h2>No ads. <br>No account needed. <br>Nothing to buy.</h2>
+</section>
+
+<section class="part" id="questions">
+<h2>Questions</h2>
+<div class="questions">
+<details>
+<summary>I have never played Go. Where do I start?</summary>
+<p>Tap Learn. 16 short lessons teach the basics, and five puzzles let you practise. Then start a new game on Easy.</p>
+</details>
+<details>
+<summary>Do I need a connection?</summary>
+<p>Not for lessons, puzzles or games against the computer.</p>
+</details>
+<details>
+<summary>Is Go the same as weiqi, baduk and igo?</summary>
+<p>Yes. They are names for the same game, one of the oldest board games still played.</p>
+</details>
+<details>
+<summary>What does the name mean?</summary>
+<p><i lang="la">Lapis</i> is Latin for stone.</p>
+</details>
+<details>
+<summary>Does the app collect any data?</summary>
+<p>It sends a little usage data, without your name, to help improve it. Read our <a href="privacy.html">privacy policy</a>.</p>
+</details>
+</div>
+<p><a href="support.html">More help</a></p>
+</section>
+</main>
+
+<footer class="end">
+<img src="images/icon.svg" width="96" height="96" alt="">
+<p class="big">Place your first stone</p>
+<p>Coming soon for iPhone, iPad and Mac</p>
+<nav aria-label="Footer"><a href="support.html">Help</a><a href="privacy.html">Privacy</a></nav>
+<p class="made">Made with love in Kraków, Poland <span class="flag" aria-hidden="true"></span></p>
+</footer>
+</body>
+</html>
