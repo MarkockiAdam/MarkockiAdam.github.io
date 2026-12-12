@@ -131,6 +131,8 @@ mark { background: #ffe08a; color: #171717; padding: 0 .25em; }
 @media (hover: hover) { .try button:not(.b):hover::after { background: #17171738; } }
 .try .taken { visibility: hidden; }
 .part .answer { min-height: 3em; color: var(--ink); }
+.pill { display: inline-flex; align-items: center; margin-top: 2rem; min-height: 52px; padding: .6rem 2rem; border-radius: 2rem; background: #171717; color: #fafafa; font-weight: 600; text-decoration: none; }
+.pill:hover { background: #000; }
 .again { margin-top: 1rem; min-height: 44px; padding: .6rem 1.5rem; border: 0; border-radius: 2rem; background: var(--ink); color: var(--paper); font: 600 1rem system-ui, sans-serif; cursor: pointer; }
 
 .trio { display: flex; justify-content: center; align-items: flex-start; margin-top: 4rem; }
