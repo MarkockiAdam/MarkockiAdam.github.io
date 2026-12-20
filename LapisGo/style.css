@@ -40,7 +40,7 @@ p { text-wrap: pretty; }
 .top nav { display: flex; gap: 1.4rem; margin-left: auto; font-size: .95rem; }
 .top nav a { text-decoration: none; color: var(--quiet); }
 .top nav a:hover { color: var(--ink); }
-.soon-chip { font-size: .8rem; font-weight: 600; padding: .35rem .8rem; border-radius: 2rem; background: var(--ink); color: var(--paper); white-space: nowrap; }
+.soon-chip { margin-left: auto; font-size: .8rem; font-weight: 600; padding: .35rem .8rem; border-radius: 2rem; background: var(--ink); color: var(--paper); white-space: nowrap; }
 @media (max-width: 44rem) { .top nav .wide { display: none; } .soon-chip { display: none; } }
 
 footer { border-top: 1px solid var(--hair); margin-top: 6rem; }
