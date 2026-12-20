@@ -85,10 +85,28 @@ footer { border-top: 1px solid var(--hair); margin-top: 6rem; }
 .stage .stone { position: absolute; width: 7%; aspect-ratio: 1; border-radius: 50%; background: var(--stone); box-shadow: 0 6px 10px -4px #2a1808a0; }
 @media (min-width: 56rem) { .hero-in { grid-template-columns: 1.05fr 1fr; } .stage { width: 100%; } }
 
-/* An iPhone, drawn around a real screenshot. */
-.phone { aspect-ratio: 1320 / 2868; padding: 2.6%; border-radius: 15% / 7%; background: #0f0e0d; box-shadow: 0 0 0 1px light-dark(#0f0e0d, #4a4540), 0 2.4rem 3.6rem -1.6rem color-mix(in srgb, var(--shadow) 55%, transparent), 0 .8rem 1.4rem -.8rem color-mix(in srgb, var(--shadow) 45%, transparent); position: relative; }
-.phone::after { content: ""; position: absolute; top: 3.6%; left: 50%; width: 29%; height: 3.1%; translate: -50%; border-radius: 2rem; background: #0f0e0d; }
-.phone img { width: 100%; height: 100%; object-fit: cover; border-radius: 12.4% / 5.7%; background: #f7f2eb; }
+/* An iPhone 16 Pro, drawn around a real screenshot. Sizes are in cqi, a hundredth of the phone's width,
+   so the titanium edge, bezel, corners and Dynamic Island keep Apple's proportions at any size. */
+.phone { position: relative; container-type: inline-size; }
+.phone picture { position: relative; display: block; padding: 1.1cqi; border-radius: 16.4cqi;
+  background: linear-gradient(140deg, #a9a49e, #55514d 14%, #2c2a28 30%, #5e5a56 52%, #2a2826 74%, #4a4643 88%, #b3aea7);
+  box-shadow: inset 0 0 0 .22cqi #ffffff55, inset 0 0 0 .55cqi #00000059,
+    0 1.4cqi 2.4cqi -.6cqi color-mix(in srgb, var(--shadow) 45%, transparent),
+    0 9cqi 16cqi -5cqi color-mix(in srgb, var(--shadow) 50%, transparent),
+    0 22cqi 34cqi -14cqi color-mix(in srgb, var(--shadow) 35%, transparent); }
+.phone img { width: 100%; height: auto; border: 2.4cqi solid #050505; border-radius: 15.3cqi; background: #f7f2eb;
+  box-shadow: 0 0 0 .2cqi #1d1c1b; }
+/* The Dynamic Island, centred in the status bar. */
+.phone picture::after { content: ""; position: absolute; top: 6.1cqi; left: 50%; width: 28.6cqi; height: 8.4cqi; translate: -50%; border-radius: 9cqi;
+  background: radial-gradient(circle at 78% 50%, #1a2433 0 1.3cqi, #0b0d10 1.6cqi, #000 2.2cqi); }
+/* A little glass: light from the top left. */
+.phone picture::before { content: ""; position: absolute; inset: 3.5cqi; z-index: 1; border-radius: 12.9cqi; pointer-events: none;
+  background: linear-gradient(118deg, #ffffff2e 0%, #ffffff0a 26%, transparent 42%); }
+/* Action button and volume on the left, side button on the right. */
+.phone::before, .phone::after { content: ""; position: absolute; width: 1cqi; border-radius: .5cqi; background: linear-gradient(90deg, #2c2a28, #77726d 45%, #3a3836); }
+.phone::before { left: -.75cqi; top: 17.5%; height: 31%;
+  -webkit-mask: linear-gradient(#000 0 15%, transparent 0 25%, #000 0 58%, transparent 0 66%, #000 0); mask: linear-gradient(#000 0 15%, transparent 0 25%, #000 0 58%, transparent 0 66%, #000 0); }
+.phone::after { right: -.75cqi; top: 28%; height: 15%; }
 
 /* Numbers under the hero. */
 .numbers { width: var(--page); margin: 0 auto; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(9rem, 1fr)); border-top: 1px solid var(--hair); border-bottom: 1px solid var(--hair); }
