@@ -233,3 +233,15 @@ main.text .try { width: min(100%, 20rem); border-radius: 1rem; }
 @keyframes press { from { opacity: 0; scale: 1.5; } 60% { opacity: 1; } }
 @keyframes drop { from { opacity: 0; scale: 1.5; } }
 @keyframes lift { to { opacity: 0; translate: 0 -40%; scale: 1.2; } }
+
+/* Also by Adam: the maker's other apps, as on his other sites. */
+.also { display: flex; flex-wrap: wrap; justify-content: center; gap: 14px 30px; padding-top: 2rem; border-top: 1px solid var(--hair); }
+.also p { flex-basis: 100%; margin: 0 0 .4rem; text-align: center; font-size: .9rem; color: var(--quiet); }
+.also a { width: 68px; font-size: .82rem; line-height: 1.4; text-align: center; white-space: nowrap; color: var(--ink); text-decoration: none; -webkit-tap-highlight-color: transparent; }
+.also img { width: 56px; height: 56px; margin: 0 auto 8px; border-radius: 22.5%; box-shadow: 0 0 0 .5px #0002, 0 6px 14px -6px #0006; transition: transform .28s cubic-bezier(.2, .9, .3, 1.25), box-shadow .28s; }
+.also a.me img { border-radius: 50%; }
+@media (hover: hover) { .also a:hover img { transform: translateY(-4px) scale(1.06); box-shadow: 0 0 0 .5px #0002, 0 14px 22px -8px #0007; } }
+.also a:active img { transform: scale(.94); transition-duration: .08s; }
+@media (max-width: 480px) { .also { column-gap: 0; row-gap: 1.2rem; } .also a { width: 33.33%; } }
+@media (prefers-reduced-motion: reduce) { .also img, .also a:is(:hover, :active) img { transition: none; transform: none; } }
+@media (min-width: 44rem) { .also { grid-column: 1 / -1; } }
